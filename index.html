@@ -1,0 +1,1219 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <!-- Google Analytics -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-DSNTL3N5XD"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-DSNTL3N5XD');
+  </script>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex, nofollow">
+  <title>日本ケミコン株式会社 — 経営構造診断 | LIMITSHIFT 30 [第11次中計対応版]</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@300;400;500;600;700&family=DM+Mono:wght@300;400;500&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --bg: #f9f7f2;
+      --navy: #1a2640;
+      --navy-light: #243450;
+      --gold: #a07820;
+      --gold-light: #c49a28;
+      --text: #1a2640;
+      --text-sub: #4a4744;
+      --border: #d8d4cc;
+      --white: #ffffff;
+    }
+
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      font-family: 'Noto Serif JP', serif;
+      background: var(--bg);
+      color: var(--text);
+      font-size: 15px;
+      line-height: 1.8;
+    }
+
+    /* ── Progress Bar ── */
+    #progress-bar {
+      position: fixed;
+      top: 0; left: 0;
+      height: 3px;
+      width: 0%;
+      background: var(--gold);
+      z-index: 1000;
+      transition: width 0.1s linear;
+    }
+
+    /* ── Nav ── */
+    nav {
+      position: fixed;
+      top: 0; left: 0; right: 0;
+      z-index: 900;
+      padding: 0 40px;
+      height: 64px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      background: transparent;
+      transition: background 0.3s, backdrop-filter 0.3s;
+    }
+    nav.scrolled {
+      background: rgba(26, 38, 64, 0.92);
+      backdrop-filter: blur(8px);
+    }
+    .nav-left {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      font-family: 'DM Mono', monospace;
+      font-size: 12px;
+      letter-spacing: 0.06em;
+      color: var(--white);
+    }
+    .nav-divider {
+      width: 1px;
+      height: 18px;
+      background: rgba(255,255,255,0.3);
+    }
+    .nav-company { color: rgba(255,255,255,0.7); }
+    .nav-cta {
+      font-family: 'DM Mono', monospace;
+      font-size: 11px;
+      letter-spacing: 0.08em;
+      color: var(--gold);
+      border: 1px solid var(--gold);
+      padding: 8px 20px;
+      text-decoration: none;
+      transition: all 0.25s;
+    }
+    .nav-cta:hover { background: var(--gold); color: var(--white); }
+
+    /* ── Hero ── */
+    #hero {
+      min-height: 100vh;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+    }
+    .hero-left {
+      background: var(--bg);
+      padding: 120px 60px 80px;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+    }
+    .hero-kicker {
+      font-family: 'DM Mono', monospace;
+      font-size: 11px;
+      letter-spacing: 0.12em;
+      color: var(--gold);
+      margin-bottom: 20px;
+      text-transform: uppercase;
+    }
+    .hero-company {
+      font-family: 'Noto Serif JP', serif;
+      font-size: 28px;
+      font-weight: 600;
+      color: var(--navy);
+      margin-bottom: 16px;
+      letter-spacing: 0.04em;
+    }
+    .hero-h1 {
+      font-family: 'Noto Serif JP', serif;
+      font-size: 32px;
+      font-weight: 300;
+      line-height: 1.5;
+      color: var(--navy);
+      margin-bottom: 32px;
+      letter-spacing: 0.03em;
+    }
+    .hero-h1 em {
+      font-style: normal;
+      color: var(--gold);
+    }
+    .hero-sub {
+      font-size: 14px;
+      line-height: 1.9;
+      color: var(--text-sub);
+      max-width: 480px;
+      border-left: 2px solid var(--gold);
+      padding-left: 20px;
+      margin-bottom: 40px;
+    }
+    .hero-meta {
+      font-family: 'DM Mono', monospace;
+      font-size: 11px;
+      color: var(--text-sub);
+      letter-spacing: 0.06em;
+      line-height: 2;
+    }
+
+    .hero-right {
+      background: var(--navy);
+      padding: 120px 60px 80px;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+    }
+    .hero-toc-title {
+      font-family: 'DM Mono', monospace;
+      font-size: 10px;
+      letter-spacing: 0.14em;
+      color: rgba(255,255,255,0.4);
+      text-transform: uppercase;
+      margin-bottom: 24px;
+    }
+    .hero-toc {
+      list-style: none;
+      margin-bottom: 48px;
+    }
+    .hero-toc li {
+      display: flex;
+      align-items: baseline;
+      gap: 16px;
+      padding: 16px 0;
+      border-bottom: 1px solid rgba(255,255,255,0.08);
+      color: rgba(255,255,255,0.75);
+      font-size: 14px;
+    }
+    .toc-num {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 22px;
+      color: var(--gold);
+      min-width: 30px;
+      font-weight: 300;
+    }
+    .hero-cta {
+      display: inline-block;
+      background: var(--gold);
+      color: var(--white);
+      font-family: 'DM Mono', monospace;
+      font-size: 12px;
+      letter-spacing: 0.08em;
+      padding: 18px 32px;
+      text-decoration: none;
+      margin-bottom: 16px;
+      transition: background 0.25s;
+    }
+    .hero-cta:hover { background: var(--gold-light); }
+    .hero-cta-sub {
+      font-size: 12px;
+      color: rgba(255,255,255,0.45);
+      font-style: italic;
+    }
+
+    /* ── Section Base ── */
+    section { padding: 100px 0; }
+    .container { max-width: 1100px; margin: 0 auto; padding: 0 60px; }
+    .section-label {
+      font-family: 'DM Mono', monospace;
+      font-size: 10px;
+      letter-spacing: 0.16em;
+      color: var(--gold);
+      text-transform: uppercase;
+      margin-bottom: 12px;
+    }
+    .section-title {
+      font-family: 'Noto Serif JP', serif;
+      font-size: 26px;
+      font-weight: 400;
+      color: var(--navy);
+      line-height: 1.5;
+      margin-bottom: 48px;
+      letter-spacing: 0.03em;
+    }
+
+    /* ── Fade In ── */
+    .fade-in {
+      opacity: 0;
+      transform: translateY(24px);
+      transition: opacity 0.7s ease, transform 0.7s ease;
+    }
+    .fade-in.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    /* ── S01 Numbers ── */
+    #s01 { background: var(--bg); }
+    .s01-lead {
+      max-width: 640px;
+      font-size: 15px;
+      line-height: 1.9;
+      color: var(--text-sub);
+      margin-bottom: 56px;
+    }
+    .num-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 2px;
+    }
+    .num-card {
+      background: var(--white);
+      border: 1px solid var(--border);
+      padding: 40px 36px;
+      position: relative;
+    }
+    .num-card.primary {
+      background: var(--navy);
+      border-color: var(--navy);
+      grid-column: span 1;
+    }
+    .num-card.pressure {
+      background: var(--bg);
+      border: 2px solid var(--gold);
+      grid-column: span 2;
+    }
+    .num-label {
+      font-family: 'DM Mono', monospace;
+      font-size: 10px;
+      letter-spacing: 0.12em;
+      color: var(--text-sub);
+      text-transform: uppercase;
+      margin-bottom: 12px;
+    }
+    .num-card.primary .num-label { color: rgba(255,255,255,0.5); }
+    .num-value {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 52px;
+      font-weight: 300;
+      color: var(--navy);
+      line-height: 1;
+      margin-bottom: 12px;
+    }
+    .num-card.primary .num-value { color: var(--white); }
+    .num-card.pressure .num-value { color: var(--gold); }
+    .num-desc {
+      font-size: 13px;
+      line-height: 1.8;
+      color: var(--text-sub);
+    }
+    .num-card.primary .num-desc { color: rgba(255,255,255,0.6); }
+    .pressure-badge {
+      font-family: 'DM Mono', monospace;
+      font-size: 10px;
+      letter-spacing: 0.1em;
+      background: var(--gold);
+      color: var(--white);
+      padding: 4px 12px;
+      display: inline-block;
+      margin-bottom: 16px;
+    }
+    .pressure-year {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 64px;
+      font-weight: 300;
+      color: var(--gold);
+      line-height: 1;
+      display: block;
+      margin-bottom: 8px;
+    }
+
+    /* ── S02 Structure ── */
+    #s02 { background: var(--navy); padding: 100px 0; }
+    #s02 .section-label { color: rgba(255,255,255,0.4); }
+    #s02 .section-title { color: var(--white); }
+    .s02-intro {
+      font-size: 15px;
+      line-height: 1.9;
+      color: rgba(255,255,255,0.7);
+      max-width: 720px;
+      margin-bottom: 56px;
+    }
+    .layer-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 2px;
+      margin-bottom: 64px;
+    }
+    .layer-card {
+      background: rgba(255,255,255,0.04);
+      border: 1px solid rgba(255,255,255,0.08);
+      padding: 36px 32px;
+      transition: background 0.25s;
+    }
+    .layer-card:hover { background: rgba(255,255,255,0.07); }
+    .layer-num {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 36px;
+      color: var(--gold);
+      opacity: 0.5;
+      font-weight: 300;
+      margin-bottom: 8px;
+    }
+    .layer-title {
+      font-family: 'DM Mono', monospace;
+      font-size: 11px;
+      letter-spacing: 0.1em;
+      color: var(--gold);
+      margin-bottom: 16px;
+      text-transform: uppercase;
+    }
+    .layer-text {
+      font-size: 14px;
+      line-height: 1.9;
+      color: rgba(255,255,255,0.65);
+    }
+    .s02-closing {
+      border-left: 2px solid var(--gold);
+      padding: 24px 32px;
+      background: rgba(160,120,32,0.06);
+      font-size: 15px;
+      line-height: 1.9;
+      color: rgba(255,255,255,0.75);
+      font-style: italic;
+    }
+
+    /* ── S03 Questions ── */
+    #s03 { background: var(--bg); }
+    .s03-lead {
+      font-size: 15px;
+      line-height: 1.9;
+      color: var(--text-sub);
+      max-width: 720px;
+      margin-bottom: 64px;
+    }
+    .q-flow { display: flex; flex-direction: column; gap: 0; }
+    .q-step {
+      display: grid;
+      grid-template-columns: 80px 1fr;
+      gap: 0;
+      position: relative;
+    }
+    .q-step::before {
+      content: '';
+      position: absolute;
+      left: 39px;
+      top: 80px;
+      bottom: -1px;
+      width: 2px;
+      background: linear-gradient(to bottom, var(--gold), rgba(160,120,32,0.1));
+    }
+    .q-step:last-child::before { display: none; }
+    .q-num-col {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      padding-top: 24px;
+    }
+    .q-circle {
+      width: 40px;
+      height: 40px;
+      border: 2px solid var(--gold);
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 18px;
+      color: var(--gold);
+      background: var(--bg);
+      position: relative;
+      z-index: 1;
+    }
+    .q-body {
+      padding: 24px 0 48px 32px;
+    }
+    .q-question {
+      font-family: 'Noto Serif JP', serif;
+      font-size: 20px;
+      font-weight: 500;
+      color: var(--navy);
+      margin-bottom: 16px;
+      line-height: 1.5;
+    }
+    .q-desc {
+      font-size: 14px;
+      line-height: 1.9;
+      color: var(--text-sub);
+      max-width: 640px;
+      margin-bottom: 20px;
+    }
+
+    /* 3 scales interactive */
+    .scales-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 12px;
+      margin-top: 8px;
+    }
+    .scale-card {
+      background: var(--white);
+      border: 1px solid var(--border);
+      padding: 24px 20px;
+      cursor: pointer;
+      transition: all 0.25s;
+      position: relative;
+      overflow: hidden;
+    }
+    .scale-card::after {
+      content: '';
+      position: absolute;
+      bottom: 0; left: 0; right: 0;
+      height: 3px;
+      background: var(--gold);
+      transform: scaleX(0);
+      transition: transform 0.25s;
+    }
+    .scale-card:hover::after, .scale-card.active::after { transform: scaleX(1); }
+    .scale-card:hover, .scale-card.active {
+      border-color: var(--gold);
+      background: #fdfbf6;
+    }
+    .scale-index {
+      font-family: 'DM Mono', monospace;
+      font-size: 10px;
+      letter-spacing: 0.1em;
+      color: var(--gold);
+      margin-bottom: 10px;
+    }
+    .scale-name {
+      font-size: 14px;
+      font-weight: 600;
+      color: var(--navy);
+      margin-bottom: 0;
+    }
+    .scale-detail {
+      font-size: 13px;
+      line-height: 1.8;
+      color: var(--text-sub);
+      max-height: 0;
+      overflow: hidden;
+      transition: max-height 0.4s ease, margin-top 0.3s;
+    }
+    .scale-card.active .scale-detail, .scale-card:hover .scale-detail {
+      max-height: 120px;
+      margin-top: 12px;
+    }
+    .scales-note {
+      font-size: 13px;
+      color: var(--text-sub);
+      font-style: italic;
+      margin-top: 16px;
+      padding-left: 16px;
+      border-left: 2px solid var(--border);
+    }
+
+    /* ── S04 Core Question ── */
+    #s04 { background: var(--navy); padding: 100px 0; }
+    #s04 .section-label { color: rgba(255,255,255,0.4); }
+    #s04 .section-title { color: var(--white); }
+    .s04-preface {
+      font-size: 14px;
+      color: rgba(255,255,255,0.55);
+      margin-bottom: 48px;
+      font-style: italic;
+    }
+    .main-question-wrap {
+      border: 1px solid rgba(160,120,32,0.4);
+      padding: 60px;
+      margin-bottom: 56px;
+      background: rgba(160,120,32,0.04);
+      position: relative;
+    }
+    .main-question-wrap::before {
+      content: '"';
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 120px;
+      color: rgba(160,120,32,0.15);
+      position: absolute;
+      top: -20px;
+      left: 40px;
+      line-height: 1;
+    }
+    .main-question {
+      font-family: 'Noto Serif JP', serif;
+      font-size: 22px;
+      font-weight: 400;
+      line-height: 1.7;
+      color: var(--white);
+      position: relative;
+      z-index: 1;
+    }
+    .chips-title {
+      font-family: 'DM Mono', monospace;
+      font-size: 10px;
+      letter-spacing: 0.14em;
+      color: rgba(255,255,255,0.4);
+      text-transform: uppercase;
+      margin-bottom: 20px;
+    }
+    .chips-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 2px;
+      margin-bottom: 48px;
+    }
+    .chip {
+      background: rgba(255,255,255,0.04);
+      border: 1px solid rgba(255,255,255,0.08);
+      padding: 28px 28px;
+    }
+    .chip-num {
+      font-family: 'DM Mono', monospace;
+      font-size: 10px;
+      letter-spacing: 0.1em;
+      color: var(--gold);
+      margin-bottom: 10px;
+    }
+    .chip-text {
+      font-size: 14px;
+      line-height: 1.9;
+      color: rgba(255,255,255,0.65);
+    }
+    .s04-invite {
+      text-align: center;
+      font-size: 16px;
+      color: rgba(255,255,255,0.6);
+      font-style: italic;
+      line-height: 1.8;
+    }
+
+    /* ── S05 OS ── */
+    #s05 { background: var(--bg); }
+    .mission-text {
+      font-family: 'Noto Serif JP', serif;
+      font-size: 18px;
+      font-weight: 400;
+      line-height: 1.8;
+      color: var(--navy);
+      max-width: 700px;
+      margin-bottom: 72px;
+      padding: 32px 40px;
+      border-left: 3px solid var(--gold);
+      background: var(--white);
+    }
+    .os-compare {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 2px;
+      margin-bottom: 72px;
+    }
+    .os-col { }
+    .os-header {
+      padding: 24px 32px;
+      font-family: 'DM Mono', monospace;
+      font-size: 11px;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+    }
+    .os-header.kaizen { background: #e8e5df; color: var(--text-sub); }
+    .os-header.innov { background: var(--navy); color: var(--gold); }
+    .os-row {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 2px;
+    }
+    .os-cell {
+      padding: 20px 32px;
+      font-size: 13.5px;
+      line-height: 1.8;
+      border-bottom: 1px solid var(--border);
+    }
+    .os-cell.kaizen { background: #f2efea; color: var(--text-sub); }
+    .os-cell.innov { background: var(--navy-light); color: rgba(255,255,255,0.72); }
+
+    .features-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 2px;
+    }
+    .feature-card {
+      background: var(--white);
+      border: 1px solid var(--border);
+      padding: 36px 32px;
+    }
+    .feature-num {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 48px;
+      color: var(--gold);
+      opacity: 0.35;
+      font-weight: 300;
+      line-height: 1;
+      margin-bottom: 12px;
+    }
+    .feature-title {
+      font-size: 15px;
+      font-weight: 600;
+      color: var(--navy);
+      margin-bottom: 12px;
+    }
+    .feature-text {
+      font-size: 13.5px;
+      line-height: 1.85;
+      color: var(--text-sub);
+    }
+
+    /* ── S06 CTA / Form ── */
+    #s06 { background: var(--bg); padding: 100px 0; }
+    .cta-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 80px;
+      align-items: start;
+    }
+    .cta-heading {
+      font-family: 'Noto Serif JP', serif;
+      font-size: 28px;
+      font-weight: 400;
+      color: var(--navy);
+      line-height: 1.5;
+      margin-bottom: 24px;
+    }
+    .cta-lead {
+      font-size: 14px;
+      line-height: 1.9;
+      color: var(--text-sub);
+      margin-bottom: 32px;
+    }
+    .cta-value {
+      border-left: 2px solid var(--gold);
+      padding: 20px 24px;
+      background: var(--white);
+      font-size: 14px;
+      line-height: 1.9;
+      color: var(--navy);
+    }
+    .form-wrap {
+      background: var(--navy);
+      padding: 48px 40px;
+    }
+    .form-title {
+      font-family: 'DM Mono', monospace;
+      font-size: 11px;
+      letter-spacing: 0.12em;
+      color: rgba(255,255,255,0.5);
+      text-transform: uppercase;
+      margin-bottom: 32px;
+    }
+    .form-group { margin-bottom: 20px; }
+    .form-group label {
+      display: block;
+      font-family: 'DM Mono', monospace;
+      font-size: 10px;
+      letter-spacing: 0.1em;
+      color: rgba(255,255,255,0.5);
+      text-transform: uppercase;
+      margin-bottom: 8px;
+    }
+    .form-group label span { color: var(--gold); }
+    .form-group input,
+    .form-group textarea {
+      width: 100%;
+      background: rgba(255,255,255,0.06);
+      border: 1px solid rgba(255,255,255,0.12);
+      color: var(--white);
+      font-family: 'Noto Serif JP', serif;
+      font-size: 14px;
+      padding: 12px 16px;
+      outline: none;
+      transition: border-color 0.2s;
+    }
+    .form-group input:focus,
+    .form-group textarea:focus { border-color: var(--gold); }
+    .form-group textarea { height: 80px; resize: vertical; }
+    .form-group input::placeholder,
+    .form-group textarea::placeholder { color: rgba(255,255,255,0.25); }
+    .form-check {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      margin-bottom: 20px;
+    }
+    .form-check input[type="checkbox"] { accent-color: var(--gold); width: 16px; height: 16px; }
+    .form-check label {
+      font-size: 12px;
+      color: rgba(255,255,255,0.55);
+    }
+    .form-submit {
+      width: 100%;
+      background: var(--gold);
+      color: var(--white);
+      font-family: 'DM Mono', monospace;
+      font-size: 12px;
+      letter-spacing: 0.1em;
+      border: none;
+      padding: 18px;
+      cursor: pointer;
+      transition: background 0.25s;
+      text-transform: uppercase;
+    }
+    .form-submit:hover { background: var(--gold-light); }
+    .form-note {
+      font-size: 11px;
+      color: rgba(255,255,255,0.3);
+      text-align: center;
+      margin-top: 16px;
+      font-style: italic;
+    }
+
+    /* Overlay */
+    #success-overlay {
+      display: none;
+      position: fixed;
+      inset: 0;
+      background: rgba(26,38,64,0.92);
+      z-index: 9999;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+    }
+    #success-overlay.show { display: flex; }
+    .success-box {
+      background: var(--bg);
+      padding: 60px 80px;
+      max-width: 480px;
+    }
+    .success-icon {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 64px;
+      color: var(--gold);
+      margin-bottom: 16px;
+    }
+    .success-title {
+      font-size: 20px;
+      font-weight: 600;
+      color: var(--navy);
+      margin-bottom: 12px;
+    }
+    .success-msg { font-size: 14px; color: var(--text-sub); line-height: 1.8; }
+
+    /* ── Footer ── */
+    footer {
+      background: var(--navy);
+      padding: 40px 60px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    .footer-left {
+      font-family: 'DM Mono', monospace;
+      font-size: 11px;
+      letter-spacing: 0.08em;
+      color: rgba(255,255,255,0.4);
+    }
+    .footer-right {
+      font-size: 12px;
+      color: rgba(255,255,255,0.35);
+    }
+
+    /* ── Responsive ── */
+    @media (max-width: 900px) {
+      #hero { grid-template-columns: 1fr; }
+      .hero-right { padding-top: 60px; }
+      .hero-left { padding: 100px 32px 60px; }
+      .hero-right { padding: 60px 32px 80px; }
+      .container { padding: 0 32px; }
+      .num-grid { grid-template-columns: 1fr; }
+      .num-card.pressure { grid-column: 1; }
+      .layer-grid { grid-template-columns: 1fr; }
+      .cta-grid { grid-template-columns: 1fr; gap: 40px; }
+      .scales-grid { grid-template-columns: 1fr; }
+      .os-compare, .os-row { grid-template-columns: 1fr; }
+      .chips-grid { grid-template-columns: 1fr; }
+      .features-grid { grid-template-columns: 1fr; }
+      footer { flex-direction: column; gap: 12px; text-align: center; }
+      .main-question-wrap { padding: 36px 28px; }
+    }
+  </style>
+</head>
+<body>
+
+<div id="progress-bar"></div>
+
+<!-- NAV -->
+<nav id="navbar">
+  <div class="nav-left">
+    <span>Proudfoot Japan</span>
+    <div class="nav-divider"></div>
+    <span class="nav-company">日本ケミコン　経営構造診断</span>
+  </div>
+  <a href="#s06" class="nav-cta">対話を申し込む</a>
+</nav>
+
+<!-- HERO -->
+<section id="hero">
+  <div class="hero-left">
+    <p class="hero-kicker">LIMITSHIFT 30 — 経営構造診断</p>
+    <p class="hero-company">日本ケミコン株式会社</p>
+    <h1 class="hero-h1">「設備はある、製品もある」のに<br><em>なぜ次の土俵が</em>見えないのか。</h1>
+    <p class="hero-sub">
+      御社の中計・決算・技術資産・競合動向を精査する中で、外部から一つの問いが生まれました。その問いが的外れかどうかを確かめるために、このページを書きました。答えを持ってきたのではありません。問いを持ってきました。
+    </p>
+    <div class="hero-meta">
+      日本ケミコン株式会社（東証プライム：6997）<br>
+      診断基準日：2026年4月（第11次中期経営計画発表後）<br>
+      根拠資料：第3四半期決算説明資料・CHEMI-CON REPORT 2025・第11次中計開示資料・採用情報
+    </div>
+  </div>
+  <div class="hero-right">
+    <p class="hero-toc-title">このページで扱う問い</p>
+    <ul class="hero-toc">
+      <li><span class="toc-num">01</span>外部から見えた数値</li>
+      <li><span class="toc-num">02</span>構造の解析</li>
+      <li><span class="toc-num">03</span>解くべき問いのプロセス</li>
+      <li><span class="toc-num">04</span>御社に投げたい問い</li>
+    </ul>
+    <a href="#s06" class="hero-cta">問いが的外れかどうかを、確かめたい</a>
+    <p class="hero-cta-sub">「違います」という答えも、私たちにとっては大切な対話です。</p>
+  </div>
+</section>
+
+<!-- S01 NUMBERS -->
+<section id="s01">
+  <div class="container">
+    <p class="section-label fade-in">01 — External Data</p>
+    <h2 class="section-title fade-in">外部から見えた数値と問い</h2>
+    <p class="s01-lead fade-in">公開されている数値を並べたとき、一つの問いが生まれました。これは批判ではありません。外部から見た景色として、率直に記します。</p>
+    <div class="num-grid">
+      <div class="num-card primary fade-in">
+        <div class="num-label">営業利益率（2026年3月期通期計画）</div>
+        <div class="num-value">2.9<small style="font-size:24px">%</small></div>
+        <div class="num-desc">第10次中計の最終年度目標8.2%に対し、3年間の改革を経てもむしろ悪化し、計画未達のまま終了。そして第11次中計（2026〜2028年度）でも、最終年度の目標を再び「営業利益率8%以上」に設定し直した。同じ山を3年かけて登り直す計画が始まっている。</div>
+      </div>
+      <div class="num-card fade-in">
+        <div class="num-label">自己資本比率（2025年3月期）</div>
+        <div class="num-value">34.5<small style="font-size:24px">%</small></div>
+        <div class="num-desc">電解コンデンサ価格カルテルによる累計500億円超の訴訟損失が財務構造を直撃。2023年末にA・B種類株式で150億円を調達した後、2026年3月には新たにC・D種類株式を追加発行し90億円を調達。第11次中計の設備投資財源とする。投資家からの種類株式に依存した資金調達が続いており、財務自立への道筋は第11次中計の成否にかかっている。</div>
+      </div>
+      <div class="num-card fade-in" style="grid-column: span 2;">
+        <div class="num-label">第11次中計 設備投資計画（2026〜2028年度）</div>
+        <div class="num-value">約200<small style="font-size:28px">億円</small><small style="font-size:16px; color: var(--text-sub); font-family:'Noto Serif JP',serif;">（3カ年合計）</small></div>
+        <div class="num-desc">内訳：大容量アルミ電解コンデンサ向け生産設備（約48億円）＋汎用品市場の提案力強化設備（約25億円）＋研究開発（約15億円）ほか。旧・第10次中計の「ハイブリッドコンデンサ増産への182億円集中投資」から、第11次中計では「成長市場（AIサーバー向け大容量品）」と「マス市場（汎用品の提案力）」という2軸への分散投資に転換した。一方でサムスン電機は同時期に「Aluminum Polymer CapacitorからMLCCへの転換加速」を公式に宣言している構図は変わっていない。</div>
+      </div>
+      <div class="num-card pressure fade-in" style="grid-column: span 2;">
+        <span class="pressure-badge">TIME PRESSURE — 4つの課題が同時に判定される年</span>
+        <div>
+          <span class="pressure-year">2028–2029</span>
+          <div class="num-label" style="color: var(--text-sub);">第11次中計の成否・財務再建・ファンド返済・復配——四重の臨界点</div>
+          <div class="num-desc" style="color: var(--text-sub); max-width: 800px;">第11次中計の最終年度（2029年3月期）に、①営業利益率8%以上・②D/Eレシオ1.0以下・③A種種類株式の金銭償還（ファンドへの返済）・④復配（普通配当の再開）という4つの目標が同時に判定される。2025年3月期実績の営業利益率は2.9%。この数字を3年で8%以上にする計画の成否が、財務再建のすべての前提となる。同じ「140億円・8%」を第10次中計でも掲げて未達だった。</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- S02 STRUCTURE -->
+<section id="s02">
+  <div class="container">
+    <p class="section-label fade-in">02 — Structural Analysis</p>
+    <h2 class="section-title fade-in">なぜ「新中計を出した」のに「土俵の定義」が変わっていないのか</h2>
+    <p class="s02-intro fade-in">第11次中計（2026〜2028年度）のキーワードは「アルミ電解コンデンサ事業の競争力強化を主軸とした事業基盤再構築」「成長市場への事業展開加速」「マス（汎用品）市場での事業展開強化」。しかしこの言葉をよく見ると、「成長市場」も「マス市場」も、どちらも「コンデンサという製品カテゴリの内側での戦い方」の話である。「次の主語を何にするか」という問いは新中計にも登場しない——外部から、こう見えた。</p>
+    <div class="layer-grid">
+      <div class="layer-card fade-in">
+        <div class="layer-num">01</div>
+        <div class="layer-title">ビジネスモデル層</div>
+        <div class="layer-text">第11次中計でも「アルミ電解コンデンサ事業の競争力強化が主軸」と明記された。「成長市場」と「マス市場」という2軸を設定したが、これは"コンデンサという製品カテゴリ内での顧客セグメントの分け方"に過ぎない。村田製作所・TDKが「部品＋電源モジュール＋設計サポート」のソリューション化で同一市場を攻める中、日本ケミコンは今中計でも「より良いコンデンサを、より広い市場に」という論理から出ていない。3Qの数字が示す通り、売上が前年比+10.3%増収でも営業利益は▲15.6%の逆転減益という構造はこのモデルから来ている。</div>
+      </div>
+      <div class="layer-card fade-in">
+        <div class="layer-num">02</div>
+        <div class="layer-title">人材層</div>
+        <div class="layer-text">新卒採用35名のうち技術系25名の中核は「生産技術開発」。アプリケーションエンジニア・グローバル技術営業・データサイエンティストの採用強化は採用情報上に確認できない。製造起点の人材構成が、デマンドサイド（誰に・どう売るか）のケイパビリティ欠如を構造的に再生産している。</div>
+      </div>
+      <div class="layer-card fade-in">
+        <div class="layer-num">03</div>
+        <div class="layer-title">財務層</div>
+        <div class="layer-text">カルテル訴訟損失500億円超が財務構造を直撃し、自己資本比率34.5%・種類株式による外部資金依存が続く。第11次中計の設備投資（約200億円）も2026年3月に発行したC・D種類株式（90億円調達）が原資の一部。研究開発費は2026年3月期3Q累計で前年比▲6.8%に削減されており、「財務的余力の制約が戦略の自由度を決める」という構造は新中計でも変わらない。第11次中計が軌道に乗らない限り、A種種類株式の金銭償還もできない。</div>
+      </div>
+      <div class="layer-card fade-in">
+        <div class="layer-num">04</div>
+        <div class="layer-title">組織文化層</div>
+        <div class="layer-text">新社長（今野健一氏、2025年4月就任）の就任メッセージのタイトルは「アルミ電解コンデンサ市場における圧倒的に優位なポジションの確立」。第10次中計の語彙が「高付加価値製品の拡販」「レジリエンス経営」「適応力強化」だったのに対し、第11次中計では「成長市場への加速」「マス市場での強化」に変わった——しかし主語はいずれも「アルミ電解コンデンサ」のままだ。製品カテゴリ自体が代替されるシナリオは、今も「市場の揺れ」として処理されているように見える。</div>
+      </div>
+    </div>
+    <blockquote class="s02-closing fade-in">
+      「これは外部公開情報から組み立てた仮説に過ぎない。<br>
+      御社の内側から見えている景色は、どう違うか——<br>
+      そこに、私たちが最もお伺いしたいことがある。」
+    </blockquote>
+  </div>
+</section>
+
+<!-- S03 QUESTION PROCESS -->
+<section id="s03">
+  <div class="container">
+    <p class="section-label fade-in">03 — The Question Process</p>
+    <h2 class="section-title fade-in">解くべき問いのプロセス</h2>
+    <p class="s03-lead fade-in">多くのJTCが、「本当に解くべき問い」を定義しないまま、既存路線の延長に戦略を描く。LimitShift 30が最初のゴールとするのは、経営者が自らの前提を疑い、「解くべき問い」をゼロから立て直せる状態になるようご支援することだ。</p>
+
+    <div class="q-flow">
+      <!-- Q1 -->
+      <div class="q-step fade-in">
+        <div class="q-num-col">
+          <div class="q-circle">1</div>
+        </div>
+        <div class="q-body">
+          <div class="q-question">勝てる土俵を、どう定義するか。</div>
+          <div class="q-desc">土俵の定義とは「社会的必然性・経営者の意思決定構造・自社の固有資産」の3つが交差する領域を指す。その交差点を、御社はどう定義しているか。</div>
+        </div>
+      </div>
+      <!-- Q2 -->
+      <div class="q-step fade-in">
+        <div class="q-num-col">
+          <div class="q-circle">2</div>
+        </div>
+        <div class="q-body">
+          <div class="q-question">その土俵の中で、どの前提を倒置すると新しい市場が生まれるか。</div>
+          <div class="q-desc">業界の常識として受け入れてきた前提を意図的に崩したとき、初めて競合が存在しない空間が生まれる。御社の事業仮説は、どの前提の上に立っているか。</div>
+        </div>
+      </div>
+      <!-- Q3 -->
+      <div class="q-step fade-in">
+        <div class="q-num-col">
+          <div class="q-circle">3</div>
+        </div>
+        <div class="q-body">
+          <div class="q-question">そのアイデアは、3つの尺度に耐えられるか。</div>
+          <div class="q-desc">事業仮説を検証する3つの尺度。カードをホバー／クリックして詳細を確認してください。</div>
+          <div class="scales-grid">
+            <div class="scale-card" onclick="this.classList.toggle('active')">
+              <div class="scale-index">SCALE ①</div>
+              <div class="scale-name">前提倒置性</div>
+              <div class="scale-detail">前提を崩したとき自社だけが有利になる構造があるか。業界の当たり前を壊せる固有の資産・知識・権限があるかを問う。</div>
+            </div>
+            <div class="scale-card" onclick="this.classList.toggle('active')">
+              <div class="scale-index">SCALE ②</div>
+              <div class="scale-name">代替不可性</div>
+              <div class="scale-detail">模倣できない理由が技術を超えたレイヤーにあるか。特許・工程・関係性・組織文化——どこに差の源泉があるかを問う。</div>
+            </div>
+            <div class="scale-card" onclick="this.classList.toggle('active')">
+              <div class="scale-index">SCALE ③</div>
+              <div class="scale-name">自動拡張性</div>
+              <div class="scale-detail">最初の顧客が次の顧客を呼ぶメカニズムがあるか。外力に頼らず市場が自走して広がる構造があるかを問う。</div>
+            </div>
+          </div>
+          <p class="scales-note">①が弱ければ②も③も必然的に崩れる。これが私たちが繰り返し見てきた構造だ。</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- S04 CORE QUESTION -->
+<section id="s04">
+  <div class="container">
+    <p class="section-label fade-in">04 — The Question We Want to Ask You</p>
+    <h2 class="section-title fade-in">御社に投げたい問いがある</h2>
+    <p class="s04-preface fade-in">上記の問いのプロセスを、御社に当てはめて考えてみた。答えは出していない。ただ、一つの問いが浮かび上がってきた。</p>
+
+    <div class="main-question-wrap fade-in">
+      <p class="main-question">御社が93年間かけて積み上げた「電気エネルギーを材料レベルから設計・制御する力」は、コンデンサという製品の文脈の外——たとえばグリッドエッジの電力品質管理という新しい主語の上——に置き直したとき、今とは全く異なる土俵の設計者になれるのではないか。</p>
+    </div>
+
+    <p class="chips-title fade-in">この問いを導き出した、外部から見えた事実</p>
+    <div class="chips-grid fade-in">
+      <div class="chip">
+        <div class="chip-num">FACT 01</div>
+        <div class="chip-text">サムスン電機は2025年に「AIサーバーおよびGPUモジュールの高性能化に伴い、Aluminum Polymer Capacitor（＝ハイブリッドコンデンサ）をMLCCに代替する傾向が拡大している」と公式に宣言。日本ケミコンが宮城工場に専用棟を建設し増産体制を敷いた主戦場で、競合が「撤退推奨」を出している構図。</div>
+      </div>
+      <div class="chip">
+        <div class="chip-num">FACT 02</div>
+        <div class="chip-text">2026年3月期第3四半期（2025年4〜12月）の売上高は前年同期比+10.3%増収——しかし営業利益は同▲15.6%減。アルミニウム価格高騰と売価変動（製品ミックス含む）がその利益を消した。増収なのに減益という「量が増えるほど収益が薄まる構造」が数字で確認できる。</div>
+      </div>
+      <div class="chip">
+        <div class="chip-num">FACT 03</div>
+        <div class="chip-text">第11次中計（2026〜2028年度）でも「アルミ電解コンデンサ事業の競争力強化が主軸」と明記された。「成長市場」と「マス市場」という2軸を設定したが、いずれもコンデンサという製品カテゴリの内側での戦い方の整理であり、「次の主語を何にするか」という問いは今回も中計に登場しない。</div>
+      </div>
+      <div class="chip">
+        <div class="chip-num">FACT 04</div>
+        <div class="chip-text">日本ケミコンはすでに最大800Vまで対応できる大型電気二重層キャパシタモジュール（電力インフラ向け）を開発・発表済みであり、再生可能エネルギー系統の瞬時電力バッファという用途も自社技術ページに明記されている。「次の土俵」の部品は手の中にある。しかしそこに向けた事業化の言葉は、第11次中計にも登場しない。</div>
+      </div>
+    </div>
+
+    <p class="s04-invite fade-in">「この問いに的外れな点があれば、ご指摘いただきたい。<br>答えを持ってきたのではありません。」</p>
+  </div>
+</section>
+
+<!-- S05 OS -->
+<section id="s05">
+  <div class="container">
+    <p class="section-label fade-in">05 — Innovation Thinking OS</p>
+    <h2 class="section-title fade-in">イノベーション思考OSを、組織に植え付ける</h2>
+
+    <div class="mission-text fade-in">
+      不確実性を武器に変える触媒。Proudfoot Japanは、答えを売る組織ではない。「解くべき問いを自力で立て、自力で解ける組織」をつくることが、私たちの本当の提供価値です。
+    </div>
+
+    <div class="os-compare fade-in">
+      <div>
+        <div class="os-header kaizen">カイゼンOS（多くのJTCの現状）</div>
+      </div>
+      <div>
+        <div class="os-header innov">イノベーション思考OS</div>
+      </div>
+
+      <div class="os-row">
+        <div class="os-cell kaizen">現在の延長線上で改善を追求する</div>
+        <div class="os-cell innov">前提を意図的に崩し、競合のいない土俵を定義できる</div>
+      </div>
+      <div class="os-row">
+        <div class="os-cell kaizen">前提を疑わず、与えられた問いを解く</div>
+        <div class="os-cell innov">「解くべき問い」を自力で立て、検証プロセスを自走できる</div>
+      </div>
+      <div class="os-row">
+        <div class="os-cell kaizen">不確実性をリスクとして排除しようとする</div>
+        <div class="os-cell innov">不確実性を、競合との差を生む源泉として使える</div>
+      </div>
+      <div class="os-row">
+        <div class="os-cell kaizen">イノベーションの芽がカイゼンの効率で刈り取られる</div>
+        <div class="os-cell innov">経営者自身が「動ける問い」を持つ状態になる</div>
+      </div>
+    </div>
+
+    <div class="features-grid fade-in">
+      <div class="feature-card">
+        <div class="feature-num">01</div>
+        <div class="feature-title">問いファースト</div>
+        <div class="feature-text">答えを提示するのではなく、「解くべき問い」の設計から始める。問いの質が、戦略の質を決める。</div>
+      </div>
+      <div class="feature-card">
+        <div class="feature-num">02</div>
+        <div class="feature-title">触媒としての伴走</div>
+        <div class="feature-text">答えを売るのではなく、組織が自走するための化学反応を起こす触媒として機能する。</div>
+      </div>
+      <div class="feature-card">
+        <div class="feature-num">03</div>
+        <div class="feature-title">OSの植え付けまで</div>
+        <div class="feature-text">「思考OS」を教えることと、それを使う勇気を持つことは別物だ。前者は教えられる。後者は経営者自身が選ぶしかない。</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- S06 CTA -->
+<section id="s06">
+  <div class="container">
+    <div class="cta-grid">
+      <div>
+        <p class="section-label fade-in">06 — 30分の対話</p>
+        <h2 class="cta-heading fade-in">問いが的外れかどうかを、<br>教えてください。</h2>
+        <p class="cta-lead fade-in">このページに書いたことは、外部公開情報だけから見えたものです。内側からしか見えないことの方が、はるかに多いはずです。「的外れです」という答えも、私たちにとっては大切な対話です。</p>
+        <div class="cta-value fade-in">私たちが30分でお伝えしたいのは、答えではありません。御社がまだ解いていない問いがあるとしたら、それはどこか——その問いを、一緒に見つけることが、この対話の目的です。</div>
+      </div>
+
+      <div>
+        <form class="form-wrap fade-in" id="contact-form" action="https://formspree.io/f/mjgalvdz" method="POST">
+          <p class="form-title">対話を申し込む</p>
+
+          <div class="form-group">
+            <label>お名前 <span>*</span></label>
+            <input type="text" name="name" required placeholder="山田 太郎">
+          </div>
+          <div class="form-group">
+            <label>会社名 <span>*</span></label>
+            <input type="text" name="company" required placeholder="株式会社〇〇">
+          </div>
+          <div class="form-group">
+            <label>役職</label>
+            <input type="text" name="title" placeholder="経営戦略部 部長">
+          </div>
+          <div class="form-group">
+            <label>メールアドレス <span>*</span></label>
+            <input type="email" name="email" required placeholder="your@email.com">
+          </div>
+          <div class="form-group">
+            <label>候補日① <span>*</span></label>
+            <input type="text" name="date1" required placeholder="例：5月10日（金）午前">
+          </div>
+          <div class="form-group">
+            <label>候補日②</label>
+            <input type="text" name="date2" placeholder="例：5月12日（日）午後">
+          </div>
+          <div class="form-group">
+            <label>候補日③</label>
+            <input type="text" name="date3" placeholder="例：5月15日（水）いつでも">
+          </div>
+          <div class="form-check">
+            <input type="checkbox" id="email-adjust" name="email_adjust" value="yes">
+            <label for="email-adjust">日程はメールで調整希望</label>
+          </div>
+          <div class="form-group">
+            <label>事前コメント（任意）</label>
+            <textarea name="comment" placeholder="気になった点、的外れだと思う点など、何でも。"></textarea>
+          </div>
+          <input type="hidden" name="source" value="日本ケミコン LP v2（第11次中計対応）- 経営戦略部 小野様">
+
+          <button type="submit" class="form-submit">対話を申し込む</button>
+          <p class="form-note">売り込みではありません。私たちの問いが的外れなら、そう言っていただければ十分です</p>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-left">Proudfoot Japan — LIMITSHIFT 30</div>
+  <div class="footer-right">本ページは日本ケミコン株式会社　経営戦略部　小野様専用の資料です</div>
+</footer>
+
+<!-- SUCCESS OVERLAY -->
+<div id="success-overlay">
+  <div class="success-box">
+    <div class="success-icon">✦</div>
+    <div class="success-title">対話のお申し込みを受け付けました</div>
+    <p class="success-msg">ご連絡いただきありがとうございます。<br>担当者より2営業日以内にご連絡いたします。</p>
+  </div>
+</div>
+
+<script>
+  // Progress bar
+  window.addEventListener('scroll', () => {
+    const scrollTop = document.documentElement.scrollTop;
+    const docHeight = document.documentElement.scrollHeight - window.innerHeight;
+    const pct = docHeight > 0 ? (scrollTop / docHeight) * 100 : 0;
+    document.getElementById('progress-bar').style.width = pct + '%';
+
+    // Nav
+    const nav = document.getElementById('navbar');
+    if (scrollTop > 60) nav.classList.add('scrolled');
+    else nav.classList.remove('scrolled');
+  });
+
+  // Intersection Observer fade-in
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach(e => {
+      if (e.isIntersecting) {
+        e.target.classList.add('visible');
+        observer.unobserve(e.target);
+      }
+    });
+  }, { threshold: 0.12 });
+
+  document.querySelectorAll('.fade-in').forEach(el => observer.observe(el));
+
+  // Form AJAX
+  const form = document.getElementById('contact-form');
+  form.addEventListener('submit', async (e) => {
+    e.preventDefault();
+    const data = new FormData(form);
+    try {
+      const res = await fetch(form.action, {
+        method: 'POST',
+        body: data,
+        headers: { 'Accept': 'application/json' }
+      });
+      if (res.ok) {
+        document.getElementById('success-overlay').classList.add('show');
+      } else {
+        alert('送信中にエラーが発生しました。しばらく経ってから再度お試しください。');
+      }
+    } catch {
+      alert('通信エラーが発生しました。');
+    }
+  });
+
+  document.getElementById('success-overlay').addEventListener('click', () => {
+    document.getElementById('success-overlay').classList.remove('show');
+  });
+</script>
+</body>
+</html>
